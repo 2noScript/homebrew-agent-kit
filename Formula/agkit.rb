@@ -1,18 +1,18 @@
 class Agkit < Formula
   desc "Run a shared chat across local agent CLIs"
   homepage "https://github.com/2noScript/agent-kit"
-  version "0.1.0"
+  version "0.2.0"
   license any_of: ["MIT", "Apache-2.0"]
   depends_on :macos
 
   on_arm do
-    url "https://github.com/2noScript/agent-kit/releases/download/v0.1.0/agkit-0.1.0-aarch64-apple-darwin.tar.gz"
-    sha256 "e10abf4600c5b7442069700ae19110eeef65eb71fe10d287d5bebb68029f833a"
+    url "https://github.com/2noScript/agent-kit/releases/download/v0.2.0/agkit-0.2.0-aarch64-apple-darwin.tar.gz"
+    sha256 "b6aca4c5cacd915f3d9c43d0f4ee343a0af3284947c5c5002a1eb6997dd40ea5"
   end
 
   on_intel do
-    url "https://github.com/2noScript/agent-kit/releases/download/v0.1.0/agkit-0.1.0-x86_64-apple-darwin.tar.gz"
-    sha256 "2cf98813b367a4e4f9551ecdc2158df47a7f07ad01a49381674f336d0cd5b185"
+    url "https://github.com/2noScript/agent-kit/releases/download/v0.2.0/agkit-0.2.0-x86_64-apple-darwin.tar.gz"
+    sha256 "1b29f29cd7caffde6d20e2a571ca48811a28b3e98bcdfeb02bd51717d5277529"
   end
 
   def install
